@@ -1,0 +1,23 @@
+<svg font-family="system-ui, sans-serif" viewBox="0 0 680 312" role="img" aria-label="Data, capacity and signal influence ERM and population risk" xmlns="http://www.w3.org/2000/svg">
+<rect x="8" y="8" width="206" height="58" rx="9" fill="#e3ecf2" stroke="#b6c5b7"/>
+<text x="111" y="30" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Sample size</text>
+<text x="111" y="48" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">Sampling uncertainty</text>
+<rect x="237" y="8" width="206" height="58" rx="9" fill="#e3ecf2" stroke="#b6c5b7"/>
+<text x="340" y="30" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Hypothesis class</text>
+<text x="340" y="48" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">Available functions</text>
+<rect x="466" y="8" width="206" height="58" rx="9" fill="#e3ecf2" stroke="#b6c5b7"/>
+<text x="569" y="30" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Data signal</text>
+<text x="569" y="48" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">Learnable patterns</text>
+<path d="M111 66V88H569V66 M340 66V106" fill="none" stroke="#899c94" stroke-width="1.7"/>
+<rect x="190" y="106" width="300" height="54" rx="9" fill="#e8eee4" stroke="#b6c5b7"/>
+<text x="340" y="128" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">ERM</text>
+<text x="340" y="146" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">Select empirical optimum</text>
+<path d="M340 160V177" fill="none" stroke="#899c94" stroke-width="1.7"/>
+<rect x="190" y="177" width="300" height="54" rx="9" fill="#e8eee4" stroke="#b6c5b7"/>
+<text x="340" y="199" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Selected model</text>
+<text x="340" y="217" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">A predictive function</text>
+<path d="M340 231V248" fill="none" stroke="#899c94" stroke-width="1.7"/>
+<rect x="190" y="248" width="300" height="54" rx="9" fill="#f4ecdb" stroke="#b6c5b7"/>
+<text x="340" y="270" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Population risk</text>
+<text x="340" y="288" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">Expected loss</text>
+</svg>

@@ -1,0 +1,27 @@
+/* ML01 teaching diagrams and controls. Shared article typography and KaTeX remain untouched. */
+.erm-note .diagram,.erm-note .panel,.erm-note .metric{background:#f9f6ee;border:1px solid var(--line);border-radius:8px;padding:16px;min-width:0;margin:24px 0}
+.erm-note svg,.erm-note .diagram img{display:block;width:100%;height:auto;font-family:system-ui,sans-serif}
+.erm-note figcaption,.erm-note small{font-size:13px;line-height:1.6;color:var(--muted)}
+.erm-note figcaption{margin-top:12px}
+.erm-note .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0}
+.erm-note .pair>*{margin:0;min-width:0}
+.erm-note .metric{display:flex;flex-direction:column;gap:4px;text-align:center}
+.erm-note .metric strong{font-size:29px;font-weight:600}
+.erm-note .chain{display:grid;justify-items:center;gap:5px;margin:22px 0}
+.erm-note .chain>div{box-sizing:border-box;width:min(100%,560px);padding:12px 16px;text-align:center;border:1px solid var(--line);border-radius:8px;background:#f9f6ee}
+.erm-note .chain small{display:block}
+.erm-note .chain>span{color:var(--accent);line-height:1.2}
+.erm-note .explorer label{display:block;font-weight:600;margin:0 0 10px}
+.erm-note .explorer output{float:right;color:var(--accent)}
+.erm-note input[type=range]{width:100%;accent-color:var(--accent)}
+.erm-note select,.erm-note button{font:inherit;font-size:14px;color:var(--ink);background:#efecdf;border:1px solid #a8bba9;border-radius:6px;padding:7px 12px;margin:5px 0 14px}
+.erm-note button{cursor:pointer}
+.erm-note .explorer :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.erm-note .risk-scroll{overflow-x:auto}
+.erm-note .risk-table{display:table;min-width:420px;width:100%;font-variant-numeric:tabular-nums}
+.erm-note .risk-table th,.erm-note .risk-table td{min-width:24px;padding:8px 5px;text-align:center}
+.erm-note .risk-table th:first-child{white-space:nowrap;text-align:left}
+.erm-note .zero{background:#dce8f5;color:#284e72}
+.erm-note .one{background:#dcece3;color:#28593f}
+.erm-note .wrong{background:#f5d9d2;color:#953d2d;font-weight:700}
+@media(max-width:620px){.erm-note .pair{grid-template-columns:1fr}.erm-note .diagram,.erm-note .panel{padding:12px}}

@@ -1,0 +1,14 @@
+<svg font-family="system-ui, sans-serif" viewBox="0 0 680 184" role="img" aria-label="Independent random feature and label" xmlns="http://www.w3.org/2000/svg">
+<rect x="20" y="10" width="270" height="58" rx="9" fill="#e3ecf2" stroke="#b6c5b7"/>
+<text x="155" y="32" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Feature X</text>
+<text x="155" y="50" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">Uniform random integer 1–10</text>
+<rect x="390" y="10" width="270" height="58" rx="9" fill="#e8eee4" stroke="#b6c5b7"/>
+<text x="525" y="32" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Label Y</text>
+<text x="525" y="50" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">Fair random binary outcome</text>
+<path d="M293 39H387" stroke="#bb7766" stroke-dasharray="5 4" stroke-width="2"/>
+<text x="340" y="30" font-size="12" fill="#a35340" font-weight="400" text-anchor="middle">Independent</text>
+<path d="M155 68V95H525V68 M340 95V115" fill="none" stroke="#899c94" stroke-width="1.7"/>
+<rect x="200" y="115" width="280" height="56" rx="9" fill="#e8eee4" stroke="#b6c5b7"/>
+<text x="340" y="137" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Data pair (X, Y)</text>
+<text x="340" y="155" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">No predictive relationship</text>
+</svg>

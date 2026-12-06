@@ -1,0 +1,47 @@
+<svg font-family="system-ui, sans-serif" viewBox="0 0 680 606" role="img" aria-label="Knowledge map connecting learning, data, risk, ERM and generalisation" xmlns="http://www.w3.org/2000/svg">
+<rect x="200" y="8" width="280" height="54" rx="9" fill="#e8eee4" stroke="#b6c5b7"/>
+<text x="340" y="30" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Machine Learning</text>
+<text x="340" y="48" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">Learning from data</text>
+<path d="M340 62V80H160V98 M340 80H520V98" fill="none" stroke="#899c94" stroke-width="1.7"/>
+<rect x="16" y="98" width="288" height="54" rx="9" fill="#e8eee4" stroke="#b6c5b7"/>
+<text x="160" y="120" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Supervised Learning</text>
+<text x="160" y="138" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">Labelled data</text>
+<rect x="376" y="98" width="288" height="54" rx="9" fill="#eff0eb" stroke="#b6c5b7"/>
+<text x="520" y="120" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Unsupervised Learning</text>
+<text x="520" y="138" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">Discover structure</text>
+<path d="M160 152V173H340V187 M111 187V173H569V187" fill="none" stroke="#899c94" stroke-width="1.7"/>
+<rect x="8" y="187" width="206" height="54" rx="9" fill="#e3ecf2" stroke="#b6c5b7"/>
+<text x="111" y="209" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Hypothesis Class</text>
+<text x="111" y="227" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">Candidate functions</text>
+<rect x="237" y="187" width="206" height="54" rx="9" fill="#e3ecf2" stroke="#b6c5b7"/>
+<text x="340" y="209" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Loss Function</text>
+<text x="340" y="227" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">Measure mistakes</text>
+<rect x="466" y="187" width="206" height="54" rx="9" fill="#e3ecf2" stroke="#b6c5b7"/>
+<text x="569" y="209" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Distribution</text>
+<text x="569" y="227" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">Generate data</text>
+<path d="M111 241V259H569V241 M340 241V278" fill="none" stroke="#899c94" stroke-width="1.7"/>
+<rect x="140" y="278" width="400" height="54" rx="9" fill="#e8eee4" stroke="#b6c5b7"/>
+<text x="340" y="300" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Empirical Risk Minimisation</text>
+<text x="340" y="318" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">Choose the lowest training loss</text>
+<path d="M340 332V350H160V366 M340 350H520V366" fill="none" stroke="#899c94" stroke-width="1.7"/>
+<rect x="16" y="366" width="288" height="54" rx="9" fill="#f4ecdb" stroke="#b6c5b7"/>
+<text x="160" y="388" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Empirical Risk</text>
+<text x="160" y="406" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">Observed average loss</text>
+<rect x="376" y="366" width="288" height="54" rx="9" fill="#e8eee4" stroke="#b6c5b7"/>
+<text x="520" y="388" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Population Risk</text>
+<text x="520" y="406" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">True expected loss</text>
+<path d="M160 420V438H520V420 M340 438V452" fill="none" stroke="#899c94" stroke-width="1.7"/>
+<rect x="140" y="452" width="400" height="54" rx="9" fill="#f5e3dc" stroke="#b6c5b7"/>
+<text x="340" y="474" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Generalisation Gap</text>
+<text x="340" y="492" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">Population risk − Training risk</text>
+<path d="M340 506V524H111V541 M340 524H569V541 M340 524V541" fill="none" stroke="#899c94" stroke-width="1.7"/>
+<rect x="8" y="541" width="206" height="54" rx="9" fill="#e8eee4" stroke="#b6c5b7"/>
+<text x="111" y="563" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Sample Size</text>
+<text x="111" y="581" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">Random fluctuation</text>
+<rect x="237" y="541" width="206" height="54" rx="9" fill="#e8eee4" stroke="#b6c5b7"/>
+<text x="340" y="563" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Model Capacity</text>
+<text x="340" y="581" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">Selection bias</text>
+<rect x="466" y="541" width="206" height="54" rx="9" fill="#e8eee4" stroke="#b6c5b7"/>
+<text x="569" y="563" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Data Signal</text>
+<text x="569" y="581" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">Learnable patterns</text>
+</svg>

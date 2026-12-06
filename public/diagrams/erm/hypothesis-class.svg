@@ -1,0 +1,11 @@
+<svg font-family="system-ui, sans-serif" viewBox="0 0 680 205" role="img" aria-label="Straight line hypothesis class" xmlns="http://www.w3.org/2000/svg">
+<path d="M30 12V190H650" fill="none" stroke="#88998f"/>
+<line x1="30" y1="170" x2="630" y2="25" stroke="#90a9bf" stroke-width="2"/>
+<line x1="30" y1="110" x2="630" y2="72" stroke="#90a9bf" stroke-width="2"/>
+<line x1="30" y1="50" x2="630" y2="155" stroke="#90a9bf" stroke-width="2"/>
+<line x1="30" y1="180" x2="630" y2="140" stroke="#90a9bf" stroke-width="2"/>
+<line x1="30" y1="143" x2="630" y2="20" stroke="#90a9bf" stroke-width="2"/>
+<line x1="30" y1="83" x2="630" y2="83" stroke="#90a9bf" stroke-width="2"/>
+<line x1="30" y1="168" x2="630" y2="52" stroke="#39956c" stroke-width="4"/>
+<text x="536" y="65" font-size="15" fill="#236344" font-weight="400" text-anchor="middle">Selected function</text>
+</svg>

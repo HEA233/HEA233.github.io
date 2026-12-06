@@ -1,0 +1,30 @@
+<svg font-family="system-ui, sans-serif" viewBox="0 0 680 228" role="img" aria-label="Previously demonstrated simulation, 1,000 trials. Dashed line: true risk = 50%." xmlns="http://www.w3.org/2000/svg">
+<path d="M53 12V190H665" stroke="#95a59b" fill="none"/>
+<line x1="53" x2="665" y1="190" y2="190" stroke="#d9dfd5"/>
+<text x="30" y="194" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">0%</text>
+<line x1="53" x2="665" y1="162.33333333333334" y2="162.33333333333334" stroke="#d9dfd5"/>
+<text x="30" y="166.33333333333334" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">10%</text>
+<line x1="53" x2="665" y1="134.66666666666669" y2="134.66666666666669" stroke="#d9dfd5"/>
+<text x="30" y="138.66666666666669" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">20%</text>
+<line x1="53" x2="665" y1="107" y2="107" stroke="#d9dfd5"/>
+<text x="30" y="111" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">30%</text>
+<line x1="53" x2="665" y1="79.33333333333334" y2="79.33333333333334" stroke="#d9dfd5"/>
+<text x="30" y="83.33333333333334" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">40%</text>
+<line x1="53" x2="665" y1="51.66666666666666" y2="51.66666666666666" stroke="#d9dfd5"/>
+<text x="30" y="55.66666666666666" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">50%</text>
+<line x1="53" x2="665" y1="24" y2="24" stroke="#d9dfd5"/>
+<text x="30" y="28" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">60%</text>
+<rect x="84.65" y="51.15483333333333" width="106.2" height="138.84516666666667" rx="4" fill="#7293b4"/>
+<text x="137.75" y="44.15483333333333" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">50.19%</text>
+<text x="137.75" y="211" font-size="11" fill="#304b46" font-weight="400" text-anchor="middle">Fixed train</text>
+<rect x="232.15" y="52.814833333333326" width="106.2" height="137.18516666666667" rx="4" fill="#83ae93"/>
+<text x="285.25" y="45.814833333333326" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">49.59%</text>
+<text x="285.25" y="211" font-size="11" fill="#304b46" font-weight="400" text-anchor="middle">Fixed test</text>
+<rect x="379.65" y="79.85899999999998" width="106.2" height="110.14100000000002" rx="4" fill="#7293b4"/>
+<text x="432.75" y="72.85899999999998" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">39.81%</text>
+<text x="432.75" y="211" font-size="11" fill="#304b46" font-weight="400" text-anchor="middle">ERM train</text>
+<rect x="527.15" y="52.8425" width="106.2" height="137.1575" rx="4" fill="#83ae93"/>
+<text x="580.25" y="45.8425" font-size="12" fill="#304b46" font-weight="400" text-anchor="middle">49.58%</text>
+<text x="580.25" y="211" font-size="11" fill="#304b46" font-weight="400" text-anchor="middle">ERM test</text>
+<line x1="53" x2="665" y1="51.66666666666666" y2="51.66666666666666" stroke="#bb8144" stroke-dasharray="6 4" stroke-width="1.8"/>
+</svg>

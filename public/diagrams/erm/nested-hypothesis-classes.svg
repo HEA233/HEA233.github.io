@@ -1,0 +1,23 @@
+<svg font-family="system-ui, sans-serif" viewBox="0 0 680 250" role="img" aria-label="Nested hypothesis classes" xmlns="http://www.w3.org/2000/svg">
+<rect x="8" y="8" width="664" height="234" rx="12" fill="#e5edf2" stroke="#9cafbe" stroke-dasharray="6 4"/>
+<text x="340" y="27" font-size="16" fill="#304b46" font-weight="600" text-anchor="middle">Expanded hypothesis class</text>
+<rect x="104" y="43" width="472" height="89" rx="9" fill="#e2eee3" stroke="#83aa90"/>
+<text x="340" y="61" font-size="13" fill="#304b46" font-weight="400" text-anchor="middle">Original hypothesis class</text>
+<circle cx="148" cy="95" r="26" fill="#8299ad"/>
+<text x="148" y="100" font-size="15" fill="#fff" font-weight="600" text-anchor="middle">45%</text>
+<circle cx="276" cy="95" r="26" fill="#39956c"/>
+<text x="276" y="100" font-size="15" fill="#fff" font-weight="600" text-anchor="middle">40%</text>
+<circle cx="404" cy="95" r="26" fill="#8299ad"/>
+<text x="404" y="100" font-size="15" fill="#fff" font-weight="600" text-anchor="middle">55%</text>
+<circle cx="532" cy="95" r="26" fill="#8299ad"/>
+<text x="532" y="100" font-size="15" fill="#fff" font-weight="600" text-anchor="middle">50%</text>
+<circle cx="148" cy="180" r="26" fill="#8299ad"/>
+<text x="148" y="185" font-size="15" fill="#fff" font-weight="600" text-anchor="middle">35%</text>
+<circle cx="276" cy="180" r="26" fill="#8299ad"/>
+<text x="276" y="185" font-size="15" fill="#fff" font-weight="600" text-anchor="middle">45%</text>
+<circle cx="404" cy="180" r="26" fill="#39956c"/>
+<text x="404" y="185" font-size="15" fill="#fff" font-weight="600" text-anchor="middle">30%</text>
+<circle cx="532" cy="180" r="26" fill="#8299ad"/>
+<text x="532" y="185" font-size="15" fill="#fff" font-weight="600" text-anchor="middle">60%</text>
+<text x="340" y="229" font-size="13" fill="#304b46" font-weight="400" text-anchor="middle">New candidates</text>
+</svg>
