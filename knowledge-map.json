@@ -1613,7 +1613,8 @@
                   "locator": "Supervised learning; empirical risk"
                 }
               ],
-              "acceptance": "Define data, objective, hypothesis class and empirical vs population risk for 3 tasks."
+              "acceptance": "Define data, objective, hypothesis class and empirical vs population risk for 3 tasks.",
+              "article": "/blog/erm/"
             },
             {
               "id": "ML02",
@@ -1646,6 +1647,9 @@
               ],
               "acceptance": "Explain bias-variance decomposition for squared error; plot learning curves and diagnose two cases."
             }
+          ],
+          "articles": [
+            "/blog/erm/"
           ]
         },
         {
